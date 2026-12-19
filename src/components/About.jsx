@@ -6,6 +6,8 @@ const collage = [
   ['/images/hero.webp', 'Leading a community health education session', 'col-span-2 row-span-2'],
   ['/images/clinic-1.webp', 'Oral screening at a dental camp', ''],
   ['/images/nhm-2.webp', 'Key-informant interview in the community', ''],
+  ['/images/burns-iec-1.webp', 'Street-level burn prevention outreach', 'col-span-2'],
+  ['/images/burns-field-3.webp', 'Household survey for the ICMR burns study', ''],
 ]
 
 export default function About() {
@@ -38,7 +40,7 @@ export default function About() {
             {education.map((e, i) => (
               <li key={e.degree}>
                 <Reveal delay={i * 0.08} className="group flex items-center gap-5 rounded-2xl border border-ink/10 bg-paper p-4 transition-[border-color,box-shadow] hover:border-teal/40 hover:shadow-lg hover:shadow-teal/5">
-                  <img src={e.image} alt="" loading="lazy" className="size-20 shrink-0 rounded-xl object-cover sm:size-24" />
+                  <img src={e.image} alt="" loading="lazy" className="h-auto w-28 shrink-0 rounded-xl sm:w-40" />
                   <div>
                     <p className="text-xs font-medium tracking-wide text-coral uppercase">{e.period}</p>
                     <p className="mt-1 font-serif text-xl">{e.degree}</p>
@@ -65,7 +67,7 @@ export default function About() {
             <Reveal delay={0.2}>
               <div className="rounded-2xl border border-dashed border-ink/20 p-5">
                 <p className="mb-2 text-xs font-semibold tracking-wide text-muted uppercase">Certifications</p>
-                {certifications.map((c) => <p key={c.title} className="text-sm"><span className="font-medium">{c.title}</span> <span className="text-muted">· {c.org}, {c.year}</span></p>)}
+                {certifications.map((c) => <p key={c.title} className="text-sm"><span className="font-medium">{c.title}</span> <span className="text-muted">· {c.org}{c.year && `, ${c.year}`}</span></p>)}
               </div>
             </Reveal>
           </div>

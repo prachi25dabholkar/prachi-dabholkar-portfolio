@@ -113,7 +113,8 @@ export const experience = [
     tags: ['Epidemiology', 'Field Operations', 'GIS'],
     points: [
       'Led operational planning for a multi-centric study of burn-injury prevalence, KAP, quality of life and out-of-pocket expenditure across 5 urban and 12 rural areas (n = 3,400 households).',
-      'Conducted primary data collection across 5 high schools (n = 260 adolescents); compiled interim and annual reports for ICMR.',
+      'Planned and conducted health promotion across all 17 sites and 5 schools: health talks for community health workers and residents, school health talks and drawing competitions on burn-injury prevention.',
+      'Conducted primary data collection on mental health literacy across 5 high schools (n = 260 adolescents), obtaining informed consent and assent; compiled interim and annual reports for ICMR.',
       'Analyzed leprosy cases at habitat and district level, and drafted and supervised the ArcGIS Atlas of Leprosy for the Andaman & Nicobar Islands.',
     ],
   },
@@ -137,8 +138,9 @@ export const experience = [
     tags: ['Community Diagnosis', 'Health Promotion'],
     points: [
       'Community diagnosis of 50 semi-urban households through observation, key-informant interviews, focus groups and surveys.',
+      'Interned as a health educator at a primary health centre, community health centre and district hospital across obstetrics & gynaecology, paediatrics, NCD and disability departments over 3 months.',
       'Designed KAP assessments and IEC materials; organized camps, puppet shows and rallies.',
-      'Achieved a 95% increase in anemia awareness among women of reproductive age (post-intervention KAP).',
+      'Designed health promotion initiatives on anemia, achieving a 95% increase in awareness among women of reproductive age (post-intervention KAP).',
     ],
   },
   {
@@ -156,8 +158,8 @@ export const experience = [
     region: 'India',
     tags: ['Clinical', 'Oral Health'],
     points: [
-      'Oral screenings and treatment plans for 50–55 patients monthly with 98% patient satisfaction.',
-      'Ran oral-health education sessions (+20% patient footfall) and managed five community screening camps.',
+      'Diagnosed conditions and planned and delivered oral health care treatments for 50–55 patients monthly with 98% patient satisfaction.',
+      'Conducted oral cancer screening camps and provided oral health education (+20% patient footfall) across five community camps.',
     ],
   },
 ]
@@ -243,7 +245,7 @@ export const projects = [
   {
     id: 'cdcp',
     title: 'Canadian Dental Care Plan Awareness Study',
-    org: 'Independent research',
+    org: 'Independent research · Statistics Canada RDC',
     year: '2026',
     category: 'Epidemiology',
     cover: null,
@@ -252,7 +254,7 @@ export const projects = [
       'Regression modelling on national Canadian Oral Health Survey (COHS) data to identify factors associated with program awareness.',
     metrics: [['COHS', 'national data'], ['R', 'RStudio'], ['Regression', 'modelling']],
     story: [
-      'Developed the study proposal examining awareness of the Canadian Dental Care Plan using national COHS data.',
+      'Developed the study proposal examining awareness of the Canadian Dental Care Plan using national COHS data, accessed at the Statistics Canada Research Data Centre at Western University.',
       'Conducting descriptive statistics and regression modelling in RStudio to identify the population groups least aware of the program, a key equity lever for uptake.',
     ],
     gallery: [],
@@ -358,14 +360,14 @@ export const skills = [
 ]
 
 export const education = [
-  { degree: 'Master of Public Health', school: 'Western University · Schulich School of Medicine & Dentistry', note: 'CEPH-accredited', period: 'Sep 2025 – Aug 2026', image: img('conf-ivey') },
+  { degree: 'Master of Public Health', school: 'Western University · Schulich School of Medicine & Dentistry', note: 'CEPH-accredited', period: 'Sep 2025 – Aug 2026', image: img('edu-mph') },
   { degree: 'PG Diploma, Community Health Care', school: 'International Institute for Population Sciences · NIPHTR', note: '', period: 'Jun 2023 – May 2024', image: img('education') },
-  { degree: 'Bachelor of Dental Surgery', school: 'MUHS · Yogita Dental College & Hospital', note: '', period: 'Oct 2016 – Dec 2021', image: img('pub-salivary') },
+  { degree: 'Bachelor of Dental Surgery', school: 'MUHS · Yogita Dental College & Hospital', note: '', period: 'Oct 2016 – Dec 2021', image: img('edu-bds') },
 ]
 
 export const leadership = [
   { title: 'Rural Changemaker', org: 'Rural Ontario Institute', period: 'Sep 2026 – Sep 2027', text: 'Selected for a competitive 12-month leadership cohort developing 14 core competencies in project management, strategic problem-solving and community leadership.' },
-  { title: 'Secretary, Fund Development Committee', org: 'Rural Ontario Institute', period: '2026 –', text: 'Supporting committee coordination and fund development for rural, northern and Indigenous communities.' },
+  { title: 'Secretary, Program Planning Committee', org: 'Rural Ontario Institute', period: '2026 –', text: 'Supporting committee coordination and program planning for rural, northern and Indigenous communities.' },
 ]
 
 export const publications = [
@@ -390,6 +392,9 @@ export const talks = [
 ]
 
 export const certifications = [
+  { title: 'Basic Life Support (BLS) – Healthcare Provider', org: 'Canadian Red Cross' },
+  { title: 'Standard First Aid & CPR/AED Level C', org: 'Canadian Red Cross' },
+  { title: 'Standard First Aid & CPR/AED Level A', org: 'Canadian Red Cross' },
   { title: 'TCPS 2: Tri-Council Policy Statement', org: 'Government of Canada', year: 'Dec 2025' },
   { title: 'Systematic Review, Meta-analysis & Scientific Writing', org: 'KLE Institute, Belagavi', year: 'May 2023' },
 ]

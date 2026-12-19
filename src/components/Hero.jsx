@@ -68,7 +68,7 @@ export default function Hero() {
             transition={{ delay: 1.1, type: 'spring', duration: 0.6, bounce: 0.25 }}
             className="float absolute -bottom-6 -left-4 flex items-center gap-3 rounded-2xl bg-paper/90 p-4 shadow-xl backdrop-blur sm:-left-10">
             <span className="grid size-11 place-items-center rounded-xl bg-sun/30 text-ink"><Award size={22} /></span>
-            <span className="text-sm leading-tight"><strong className="block">Best Paper</strong><span className="text-muted">EMS Research Day 2026</span></span>
+            <span className="text-sm leading-tight"><strong className="block">Poster presenter</strong><span className="text-muted">London Health Research Day 2026</span></span>
           </motion.div>
           <motion.div initial={{ opacity: 0, transform: 'translateY(-12px) scale(0.95)' }} animate={{ opacity: 1, transform: 'translateY(0px) scale(1)' }}
             transition={{ delay: 1.25, type: 'spring', duration: 0.6, bounce: 0.25 }}
