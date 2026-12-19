@@ -25,7 +25,7 @@ export default function Doodles() {
             {icons.filter((it) => it[1] === side).map(([Icon, , x, top, dur], i) => (
               <span key={i} className={`doodle absolute ${TWINKLE.has(Icon) ? 'twinkle' : ''}`}
                 // left stays inside the margin, with room for the drift
-                style={{ left: `calc((100% - ${SIZE + 20}px) * ${x / 100})`, top: `${top / 1.1}%`, opacity: 0.4, animationDuration: `${dur}s`, animationDelay: `-${(i * 4.3) % dur}s` }}>
+                style={{ left: `calc((100% - ${SIZE + 20}px) * ${x / 100})`, top: `${top / 1.1}%`, opacity: 0.22, animationDuration: `${dur}s`, animationDelay: `-${(i * 4.3) % dur}s` }}>
                 <Icon size={SIZE} strokeWidth={1.5} />
               </span>
             ))}

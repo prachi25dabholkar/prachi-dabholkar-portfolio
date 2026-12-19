@@ -118,7 +118,7 @@ export default function Projects() {
   return (
     <Section id="work" eyebrow="Selected work" title="Case studies in research, mapping and community health."
       intro="From 3,400-household surveys to disease atlases and health-system policy. Open any project for the full story.">
-      <div className="mb-8 flex flex-wrap gap-2" role="group" aria-label="Filter projects">
+      <div className="mb-8 flex flex-wrap justify-center gap-2 md:justify-start" role="group" aria-label="Filter projects">
         {cats.map((c) => <Chip key={c} data-group="work" count={count(c)} active={cat === c} onClick={() => setCat(c)}>{c}</Chip>)}
       </div>
       {/* Crossfade the whole grid per filter: no per-card layout measuring, so filtering stays smooth. */}

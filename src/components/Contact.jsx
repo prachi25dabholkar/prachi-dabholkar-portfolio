@@ -13,12 +13,14 @@ export default function Contact() {
     <section id="contact" className="relative overflow-hidden bg-teal px-4 py-24 text-paper sm:px-8 md:py-32">
       <div className="grain pointer-events-none absolute inset-0 opacity-40" />
       <div className="relative mx-auto max-w-6xl">
+        <div className="text-center md:text-left">
         <Reveal y={12}><p className="mb-3 text-xs font-semibold tracking-[0.2em] text-sun uppercase">Contact</p></Reveal>
-        <h2 className="max-w-4xl font-serif text-5xl leading-[1.02] text-balance md:text-7xl">
+        <h2 className="mx-auto max-w-4xl font-serif text-[2.6rem] leading-[1.02] text-balance min-[375px]:text-5xl md:mx-0 md:text-7xl">
           <MaskText stagger={0.06}>{'Let’s build healthier, fairer systems'}</MaskText>{' '}
           <em className="text-sun"><MaskText delay={0.35}>together.</MaskText></em>
         </h2>
-        <Reveal delay={0.3}><p className="mt-6 max-w-xl text-lg text-paper/70">Open to research, program evaluation, knowledge translation and community health roles across Canada.</p></Reveal>
+        <Reveal delay={0.3}><p className="mx-auto mt-6 max-w-xl text-base text-paper/70 sm:text-lg md:mx-0">Open to research, program evaluation, knowledge translation and community health roles across Canada.</p></Reveal>
+        </div>
         <Reveal delay={0.15} className="mt-12 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr]">
           <div className="flex items-center justify-between gap-3 rounded-2xl bg-paper p-5 text-ink md:col-span-2 lg:col-span-1">
             <a href={`mailto:${profile.email}`} className="flex min-w-0 items-center gap-3">
@@ -45,7 +47,7 @@ export default function Contact() {
           </Reveal>
         )}
         <span className="sr-only" aria-live="polite">{copied ? 'Email copied' : ''}</span>
-        <footer className="mt-24 flex flex-col justify-between gap-2 border-t border-paper/15 pt-6 text-sm text-paper/50 sm:flex-row">
+        <footer className="mt-24 flex flex-col justify-between gap-2 border-t border-paper/15 pt-6 text-center text-sm text-paper/50 sm:flex-row sm:text-left">
           <span>&copy; {new Date().getFullYear()} {profile.name}</span>
           <span>Public health · Health equity · Community research</span>
         </footer>

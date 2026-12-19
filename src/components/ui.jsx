@@ -45,7 +45,7 @@ export function ClipImage({ src, alt = '', className = '', imgClassName = '', de
   return (
     <motion.div className={`overflow-hidden ${className}`}
       initial={{ clipPath: 'inset(100% 0% 0% 0%)' }} whileInView={{ clipPath: 'inset(0% 0% 0% 0%)' }}
-      viewport={{ once: true, margin: '-60px' }} transition={{ duration: 1.1, ease: EASE_OUT, delay }}>
+      viewport={{ once: true, margin: '0px 0px -60px 0px' }} transition={{ duration: 1.1, ease: EASE_OUT, delay }}>
       <motion.img src={src} alt={alt} loading="lazy" className={`size-full object-cover ${imgClassName}`}
         initial={{ transform: 'scale(1.2)' }} whileInView={{ transform: 'scale(1)' }} viewport={{ once: true }}
         transition={{ duration: 1.4, ease: EASE_OUT, delay }} />
@@ -95,9 +95,12 @@ export function Section({ id, eyebrow, title, intro, children, className = '' })
   return (
     <section id={id} className={`px-4 py-24 sm:px-8 md:py-32 ${className}`}>
       <div className="mx-auto max-w-6xl">
-        <Reveal y={12}><p className="mb-3 flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-coral uppercase"><span className="h-px w-8 bg-current" />{eyebrow}</p></Reveal>
-        <h2 className="max-w-3xl font-serif text-4xl leading-[1.05] font-medium text-balance md:text-6xl"><MaskText>{title}</MaskText></h2>
-        {intro && <Reveal delay={0.2}><p className="mt-5 max-w-2xl text-lg text-muted">{intro}</p></Reveal>}
+        {/* header centred on phones, left-aligned from md */}
+        <div className="text-center md:text-left">
+          <Reveal y={12}><p className="mb-3 flex items-center justify-center gap-3 text-xs font-semibold tracking-[0.2em] text-coral uppercase md:justify-start"><span className="h-px w-8 bg-current" />{eyebrow}<span className="h-px w-8 bg-current md:hidden" /></p></Reveal>
+          <h2 className="mx-auto max-w-3xl font-serif text-[2rem] leading-[1.08] font-medium text-balance min-[375px]:text-4xl md:mx-0 md:text-6xl"><MaskText>{title}</MaskText></h2>
+          {intro && <Reveal delay={0.2}><p className="mx-auto mt-5 max-w-2xl text-base text-muted sm:text-lg md:mx-0">{intro}</p></Reveal>}
+        </div>
         <div className="mt-14">{children}</div>
       </div>
     </section>

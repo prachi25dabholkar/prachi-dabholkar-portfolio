@@ -22,7 +22,7 @@ function Tile({ g, i, onOpen }) {
         </div>
         <span className="pointer-events-none absolute inset-0 bg-linear-to-t from-ink/85 via-ink/10 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100" />
         <span className="pointer-events-none absolute right-4 bottom-4 left-4 flex translate-y-3 items-end justify-between gap-3 text-left opacity-0 transition-[opacity,transform] duration-300 ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:translate-y-0 group-focus-visible:opacity-100">
-          <span>
+          <span className="min-w-0">
             <span className="mb-1.5 inline-block rounded-full bg-sun px-2 py-0.5 text-[10px] font-bold tracking-wider text-ink uppercase">{g.tag}</span>
             <span className={`block font-medium text-paper ${g.span === 'big' ? 'text-lg' : 'text-sm'}`}>{g.cap}</span>
           </span>
@@ -41,7 +41,7 @@ export default function Gallery() {
   return (
     <Section id="field" className="bg-paper-2/60" eyebrow="In the field" title="Public health happens where people live."
       intro="Moments from household surveys, health camps, classrooms and conference halls. Tap any photo to explore, or swipe through on mobile.">
-      <div className="mb-8 flex flex-wrap gap-2" role="group" aria-label="Filter photos">
+      <div className="mb-8 flex flex-wrap justify-center gap-2 md:justify-start" role="group" aria-label="Filter photos">
         {tags.map((t) => <Chip key={t} data-group="field" count={count(t)} active={tag === t} onClick={() => setTag(t)}>{t}</Chip>)}
       </div>
       <AnimatePresence mode="wait" initial={false}>

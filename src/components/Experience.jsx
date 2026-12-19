@@ -16,19 +16,19 @@ export default function Experience() {
   return (
     <Section id="experience" className="bg-paper-2/60" eyebrow="Experience" title="From field operations to health-system research."
       intro="Eight roles across two countries, each one moving closer to the systems that shape population health. Tap a role to see what I did.">
-      <div className="mb-8 flex flex-wrap gap-2" role="group" aria-label="Filter by country">
+      <div className="mb-8 flex flex-wrap justify-center gap-2 md:justify-start" role="group" aria-label="Filter by country">
         {regions.map((r) => <Chip key={r} data-group="exp" active={region === r} onClick={() => { setRegion(r); setOpen(0) }}>{r}</Chip>)}
       </div>
       <motion.ol ref={track} layout="position" className="relative pl-6 sm:pl-10">
         <span aria-hidden className="absolute inset-y-0 left-0 w-px bg-ink/15" />
-        <motion.span aria-hidden className="absolute inset-y-0 left-0 w-0.5 origin-top bg-linear-to-b from-coral to-teal-2" style={{ scaleY: scrollYProgress }} />
+        <motion.span aria-hidden className="absolute inset-y-0 left-0 w-0.5 origin-top bg-coral" style={{ scaleY: scrollYProgress }} />
         <AnimatePresence mode="popLayout">
           {list.map((e, i) => {
             const isOpen = open === i
             return (
               <motion.li layout="position" key={e.role + e.org} initial={{ opacity: 0, x: -12 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0 }}
                 transition={{ duration: 0.35, delay: i * 0.03 }} className="relative mb-4">
-                <span className={`absolute top-6 -left-[31px] size-3 rounded-full ring-4 ring-paper transition-colors sm:-left-[47px] ${isOpen ? 'bg-coral' : 'bg-sage'}`} />
+                <span className={`absolute top-6 -left-[29px] size-3 rounded-full ring-4 ring-paper transition-colors sm:-left-[45px] ${isOpen ? 'bg-coral' : 'bg-sage'}`} />
                 <button onClick={() => setOpen(isOpen ? -1 : i)} aria-expanded={isOpen}
                   className={`w-full rounded-2xl border p-5 text-left transition-[background-color,border-color,box-shadow] duration-300 sm:p-6 ${isOpen ? 'border-teal/30 bg-paper shadow-xl shadow-teal/5' : 'border-transparent hover:bg-paper/70'}`}>
                   <div className="flex items-start justify-between gap-4">

@@ -103,12 +103,13 @@ export default function Impact() {
   return (
     <section className="bg-teal px-4 py-20 text-paper sm:px-8 md:py-24">
       <div className="mx-auto grid max-w-6xl items-center gap-14 lg:grid-cols-2">
-        <div>
+        {/* centred while stacked (below lg), left-aligned beside the dot grid */}
+        <div className="text-center lg:text-left">
           <Reveal>
             <p className="mb-3 text-xs font-semibold tracking-[0.2em] text-sun uppercase">Impact at a glance</p>
-            <h2 className="font-serif text-3xl leading-tight text-balance md:text-5xl">Behind every number is a household, a classroom, a clinic.</h2>
+            <h2 className="mx-auto max-w-2xl font-serif text-3xl leading-tight text-balance md:text-5xl lg:mx-0">Behind every number is a household, a classroom, a clinic.</h2>
           </Reveal>
-          <dl className="mt-10 grid grid-cols-2 gap-x-6 gap-y-8">
+          <dl className="mx-auto mt-10 grid max-w-xl grid-cols-2 gap-x-6 gap-y-8 lg:mx-0 lg:max-w-none">
             {stats.map((st, i) => (
               <Reveal key={st.label} delay={i * 0.08}>
                 <dt className="sr-only">{st.label}</dt>
@@ -131,7 +132,7 @@ export default function Impact() {
             </div>
             <div ref={tip} aria-hidden className="pointer-events-none absolute top-0 left-0 z-10 rounded-full bg-paper px-3 py-1 text-xs font-medium whitespace-nowrap text-ink opacity-0 shadow-lg transition-opacity duration-150" />
           </div>
-          <figcaption className="mt-4 flex flex-wrap items-center gap-x-2 text-xs text-paper/60">
+          <figcaption className="mt-4 flex flex-wrap items-center justify-center gap-x-2 text-xs text-paper/60 lg:justify-start">
             <span>Each dot = 10 of the 3,400 households surveyed.</span>
             <span className="inline-flex items-center gap-1.5 text-paper/80"><i className="size-2.5 rounded-full bg-[radial-gradient(circle,var(--color-paper)_0_26%,var(--color-teal)_30%)] shadow-[inset_0_0_0_1.5px_var(--color-paper)]" /> Ringed dots hold a story: hover or tap one.</span>
           </figcaption>

@@ -7,7 +7,6 @@ export const profile = {
   phone: '+1 (437) 299-2893',
   linkedin: 'https://www.linkedin.com/in/dr-prachi-dabholkar-207a931b4',
   location: 'Ontario, Canada',
-  portrait: img('conf-lhrd'),
   cv: null, // hidden for now; set to '/Prachi-Dabholkar-CV.pdf' (file lives in public/) to show the Download CV buttons
   tagline:
     'I bridge what happens in the clinic with what unfolds across populations, turning field evidence, lived experience and spatial data into equity-focused health solutions.',
@@ -17,6 +16,15 @@ export const profile = {
     'I care about the gap between how health systems are designed and how people actually experience them, and about closing that gap with evidence that leads to action.',
   ],
 }
+
+// Hero photo carousel: each photo rotates with its own badge (title + event).
+export const heroSlides = [
+  { src: img('conf-lhrd'), title: 'Poster presenter', event: 'London Health Research Day 2026', alt: 'Prachi Dabholkar presenting her poster at London Health Research Day' },
+  { src: img('edu-mph'), title: 'MPH graduate', event: 'Western University · Class of 2026', alt: 'Prachi Dabholkar at Western University fall convocation with her MPH degree' },
+  { src: img('conf-ivey'), title: 'Top 11 of 50 teams', event: 'The President’s Challenge, Ivey 2026', alt: 'Prachi Dabholkar with fellow finalists at The President’s Challenge, Ivey Business School' },
+  { src: img('conf-gbc'), title: 'Top-voted solution', event: 'Global Brigades Canada Summit 2026', alt: 'Prachi Dabholkar at the Global Brigades Canada Impact Summit' },
+  { src: img('conf-wrf'), title: 'Presenter', event: 'Western Research Forum 2026', alt: 'Prachi Dabholkar presenting at the Western Research Forum' },
+]
 
 export const stats = [
   { value: 3400, suffix: '', label: 'Households surveyed', note: 'ICMR multi-centric burns study' },
